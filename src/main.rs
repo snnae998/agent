@@ -1260,6 +1260,8 @@ mod tests {
             v6_region: String::new(),
             ip4: "192.0.2.1".into(),
             ip6: String::new(),
+            play4: "United States".into(),
+            play6: String::new(),
             checked,
         }
     }
